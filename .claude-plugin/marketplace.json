@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "outline-driven-writing",
+  "owner": {
+    "name": "KazukiYunoue"
+  },
+  "metadata": {
+    "description": "アウトライン駆動執筆のための Claude Code プラグインを配布するマーケットプレイス。"
+  },
+  "plugins": [
+    {
+      "name": "writing",
+      "source": "./",
+      "description": "アイディアの発散から原稿の完成まで、執筆ワークフロー全体を支援するアウトライン駆動執筆プラグイン。"
+    }
+  ]
+}
