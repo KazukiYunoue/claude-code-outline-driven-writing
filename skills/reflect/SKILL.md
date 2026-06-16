@@ -1,4 +1,5 @@
 ---
+name: reflect
 description: ideas/ のアイディアを outline.md / project.md / research/ / settings/ へ整理・反映する。書き留めたアイディアを構造へ落とし込むときに使用。フィードバックファイルの反映や @claude 指示の処理もここで行う。
 ---
 

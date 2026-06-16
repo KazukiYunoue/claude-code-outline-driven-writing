@@ -1,4 +1,5 @@
 ---
+name: progress
 description: drafts/ の原稿の文字数・ページ数・進捗状況を集計して表示する。進み具合を確認したいときに使用。
 ---
 
