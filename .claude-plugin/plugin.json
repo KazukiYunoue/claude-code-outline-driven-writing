@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "writing",
   "displayName": "Outline-Driven Writing",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "アイディアの発散から原稿の完成まで、執筆ワークフロー全体を支援するアウトライン駆動執筆プラグイン。",
   "author": {
     "name": "KazukiYunoue"

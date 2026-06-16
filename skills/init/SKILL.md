@@ -1,4 +1,5 @@
 ---
+name: init
 description: 執筆プロジェクトの作業ディレクトリ（ideas/ research/ drafts/）とプロジェクトファイル（project.md, outline.md）を作成する。新しい執筆プロジェクトを始めるとき、または作業環境を整えるときに使用。
 ---
 
