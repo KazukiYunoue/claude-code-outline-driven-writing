@@ -59,16 +59,19 @@ outline.md      # 作品のアウトライン
 
 スラッシュで明示的に呼べるほか、「校正して」のような自然な指示でも起動します。
 
+> [!NOTE]
+> Claude Code のバージョンによっては、コマンドが `/draft` のように短縮表示されることがあります。ただし `init`・`review` は組み込みコマンドと名前が重なるため、確実に本プラグインのスキルを呼ぶには `/writing:init`・`/writing:review` のようにフル表記で入力するのが安全です。
+
 ## ワークフロー
 
 ```
-/research ⇄ /idea → /reflect → /draft → /proofread → /review
-              ↑         │         │
-              └─────────┴─────────┘
-                 /feedback (outline.md / drafts/*.md → /idea へ戻す)
+research ⇄ idea → reflect → draft → proofread → review
+             ↑        │        │
+             └────────┴────────┘
+                feedback (outline.md / drafts/*.md → idea へ戻す)
 ```
 
-起点は `/research` でも `/idea` でも構いません。リサーチから得たインサイトを `/idea` で書き留めて往復しながら材料を集めます。
+起点は research でも idea でも構いません。リサーチから得たインサイトを idea で書き留めて往復しながら材料を集めます。
 
 1. **調査・リサーチ** (`/writing:research`) — 必要な情報をバックグラウンドで収集
 2. **アイディアの発散** (`/writing:idea`) — 思いついたことやインサイトを記録
@@ -94,8 +97,8 @@ outline.md      # 作品のアウトライン
 `/writing:feedback` は対象ファイルの各行を引用形式にしたアイディアファイルを作成します。引用にコメントを書き加えて `/writing:reflect` を実行すると、コメントが該当ファイルへ反映されます。このループはアウトライン段階・草案段階のどちらでも使えます。
 
 ```
-アウトライン段階: /reflect → /feedback outline.md → (コメント追記) → /reflect → ...
-草案段階:        /draft   → /feedback drafts/01.md → (コメント追記) → /reflect → /draft → ...
+アウトライン段階: /writing:reflect → /writing:feedback outline.md → (コメント追記) → /writing:reflect → ...
+草案段階:        /writing:draft   → /writing:feedback drafts/01.md → (コメント追記) → /writing:reflect → /writing:draft → ...
 ```
 
 フィードバックしたい行だけを残してコメントを追記し、`/writing:reflect` で反映させます。
