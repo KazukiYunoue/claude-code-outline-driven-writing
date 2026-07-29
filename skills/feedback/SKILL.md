@@ -1,6 +1,6 @@
 ---
 name: feedback
-description: 指定したファイル（outline.md や drafts/*.md）の各行を引用化したフィードバック用アイディアファイルを作成する。アウトラインや草案にコメントを付けてブラッシュアップしたいときに使用。
+description: 指定したファイル（アウトライン・プロット・草案など）の各行を引用化したフィードバック用アイディアファイルを作成する。アウトラインや草案にコメントを付けてブラッシュアップしたいときに使用。
 ---
 
 # フィードバック用アイディアの作成
@@ -9,7 +9,7 @@ description: 指定したファイル（outline.md や drafts/*.md）の各行�
 
 ## 引数
 
-$ARGUMENTS: フィードバック対象のファイルパス（例: `drafts/01-序章.md`、`outline.md`）
+$ARGUMENTS: フィードバック対象のファイルパス（例: `drafts/01-序章.md`、`outline.md`、`outlines/01-序章.md`、`plots/01-序章.md`）
 
 ## 手順
 
@@ -44,4 +44,4 @@ source: {対象ファイルパス}
 
 - 空行は引用に含めない（読みやすさのため）。
 - frontmatter の `type: feedback` と `source:` で通常のアイディアと区別する。
-- ユーザーが編集した後、`/writing:reflect` で `source:` の元ファイルと照合して反映される。
+- ユーザーが編集した後、`/writing:reflect` が `source:` の元ファイルと照合して反映する。**反映先は `source:` のファイルとは限らない** — `/writing:reflect` がコメントごとに、上流の層（アウトライン・プロット・`settings/`）へ遡るべきかを判定する。
